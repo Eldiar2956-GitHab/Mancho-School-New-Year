@@ -1,0 +1,319 @@
+body{
+  background-color: black;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+.logo{
+  width: 40px;
+  height: auto;
+  position: absolute;
+  top:30px;
+  left:30px;
+}
+.HeaderMain{
+  text-align: center;
+    display: grid;
+    grid-auto-columns: inherit;
+    grid-auto-flow: dense;
+    grid-auto-rows: max-content;
+    justify-content: space-around;
+    background-image: url(/src/assets/Kyrgyzstan.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    height: 86vh;
+    align-items: center;
+}
+.boxsInfo{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  width: 160px;
+  height: 60px;
+  margin-left:20px;
+  background: black;
+  border:2px solid white;
+  border-radius:10px;
+  transition: 0.3s ease;
+&:hover{
+  opacity: 50%;
+}
+}
+.Logo_Info{
+  margin-left:4em;
+}
+.ParagrafText,.ParagrafText{
+  color:#FFFFFF80;
+  font-family: Inter;
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 12px;
+  line-height: 100%;
+  letter-spacing: 0%;
+
+}
+.boxs_flexs{
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.cart{
+  margin-top:3em;
+  font-size:64px;
+  font-weight:700;
+}
+.cartImg{
+  width: 50px;
+  height: auto;
+  margin-right:10px;
+}
+.info_cart{
+  width:390px;
+  height: auto;
+  margin-left: 5em;
+  margin-bottom:1em;
+  font-size:20px;
+  font-weight:500;
+
+}
+.mini{
+  text-align: start;
+  font-size:10px;
+  margin:0;
+}
+.maxs{
+  margin:0;
+}
+.PhoneIphon{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+.ImagesPhone{
+  width:100%;
+  height: auto;
+}
+nav{
+  display:block;
+  margin-left:5em;
+  margin-top:4em;
+  margin-bottom:4em;
+}
+.PhoneTextIconGlav{
+  font-size: 64px;
+  font-weight: 700;
+  margin:0;
+}
+.PhoneTextParag{
+  font-size:20px;
+  font-weight: 500;
+  color:#FFFFFF99;
+  margin:0;
+}
+main{
+  font-size: 64px;
+  font-weight: 700;
+  width: 600px;
+  margin-top:8%;
+}
+
+
+.twoGlavBoxs{
+  background:#141414;
+  padding:4em;
+}
+.infoGamming{
+  background-color:#CBEA5E;
+  display: flex;
+  justify-content: space-around;
+  border-radius:60px;
+}
+.twoPhone{
+  width:700px;
+  height: auto;
+}
+.PlayInfo{
+  color:#00000080;
+}
+.playtInfoGamm{
+  margin:0;
+  text-align: start;
+}
+.infoPresent{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.ParsentText{
+  display: flex;
+    width: 590px;
+    height: 410px;
+    border-radius: 20px;
+    background-color: white;
+    color: black;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 2em;
+    margin-bottom: 2em;
+}
+.parsent{
+  position: absolute;
+  width: 280px;
+  height: 307px;
+  right: 15em;
+
+}
+.textH1{
+  font-size: 64px;
+  font-weight: 700;
+  text-align: start;
+}
+.textGlavInfo{
+  color:#00000080;
+}
+.textParagraf{
+  margin:0;
+  width: 400px;
+  text-align: start;
+  transition: 0.3s ease;
+  cursor: pointer;
+  &:hover{
+    color:#9ad5f5;
+    cursor: pointer;
+  }
+}
+.MacbucInfo{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background: #0066FF;
+  border-radius: 60px;
+}
+.parsentMacBuc{
+  color:#FFFFFF80;
+  margin-left:-6em;
+}
+
+.textParagrafBoxs{
+  font-size: 64px;
+  font-weight: 700;
+  color: black;
+  margin: 0;
+  width: 400px;
+}
+.Terinal_info{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  margin-top: 2em;
+  margin-bottom: 2em;
+  border-radius: 60px;
+  padding-left: 17%;
+}
+.terminalPlay{
+  color: black;
+  margin: 0;
+  width: 400px;
+  text-align: start;
+  margin-bottom: 6%;
+}
+.imgMap{
+  margin-left: 15%;
+}
+.CartInfo{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.MapBocx{
+  display: block;
+  justify-content: center;
+  align-items: center;
+  text-align: start;
+  background-color: white;
+  border-radius: 20px;
+  width: 590px;
+  height:410px;
+}
+.MapTeg{
+  display: block;
+  font-size: 64px;
+  font-weight: 700;
+  margin: 0;
+  color: #00000080;
+  margin-left: 15%;
+  margin-top: 15%;
+}
+.MapParagraf{
+  font-size: 64px;
+  font-weight: 700;
+  margin:0;
+  color: black;
+  margin-left: 15%;
+}
+ .most{
+  background-image: url('./assets/Frame\ 5516.png');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 440px;
+  margin-top: 2em;
+  margin-bottom: 2em;
+  border-radius: 60px;
+} 
+
+.Header{
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  height: 200px;
+  background-color: black; 
+}
+.infoText{
+  margin-top:1em;
+  margin-bottom:1em;
+  width:330px;
+  text-align: start;
+  color: #FFFFFF80;
+}
+.titleText{
+  margin: 0;
+  color:#FFFFFF80;
+}
+.textInfo{
+  font-size: 14px;
+  font-weight: 700;
+  color:#FFFFFF80;
+  margin-top:10px;
+  margin-bottom:10px;
+  margin-top:3em;
+  transition: 0.3s ease;
+&:hover{
+  color: white;
+}
+}
+.Info_Product,.About{
+  width:200px;
+}
+.textParagraf{
+  font-size: 14px;
+  font-weight: 700;
+  color:white;
+    margin-top:15px;
+  margin-bottom:15px;
+}
+.Web_Info{
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap:20px;
+  margin-top: 3em;
+  margin-right:3em;
+}
+.feasbuc,.twith,.instagram,.youtub,.telegram:hover{
+  box-shadow: 5px 5px 5px rgba(white,0.2);
+}
